@@ -12,7 +12,6 @@
 
 import PackageDescription
 
-#if false // FIXME: Disabled while we're debugging a runtime crash (rdar://150240032)
 let _traits: Set<Trait> = [
   .default(
     enabledTraits: [
@@ -30,12 +29,11 @@ let _traits: Set<Trait> = [
     description: """
       Enables source-unstable prototypes of `SortedSet` and `SortedDictionary`,
       two potential new collection types implementing in-memory B-trees.
-      These are early developer drafts, and they not ready for use in 
+      These are early developer drafts, and they not ready for use in
       production. We will make significant, source breaking API changes to these
-      types before they ship. 
+      types before they ship.
       """),
 ]
-#endif
 
 // This package recognizes the conditional compilation flags listed below.
 // To use enable them, uncomment the corresponding lines or define them
